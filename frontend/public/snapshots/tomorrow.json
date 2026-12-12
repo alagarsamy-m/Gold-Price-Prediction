@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-11T18:29:04.873959Z",
-  "prediction_date": "2026-12-12",
-  "target_date": "2026-12-12",
+  "generated_at": "2026-12-12T17:07:32.950230Z",
+  "prediction_date": "2026-12-13",
+  "target_date": "2026-12-13",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": true,
   "last_data_date": "2026-12-11",
-  "last_actual_usd": 3744.5,
-  "reference_live_usd": 3744.7,
-  "reference_as_of": "2026-12-11T18:29:06.747563Z",
+  "last_actual_usd": 3743.7,
+  "reference_live_usd": 3743.7,
+  "reference_as_of": "2026-12-12T17:07:34.726705Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3744.7,
-  "usd_inr_rate": 92.318,
+  "tomorrow_usd": 3743.7,
+  "usd_inr_rate": 92.42,
   "trend": "stable",
   "direction_vs_today": "stable",
   "direction_delta_pct": 0.0,
   "direction_delta_usd": 0.0,
   "pct_change": 0.0,
-  "tomorrow_price_24k_per_gram": 12134.93,
-  "tomorrow_price_22k_per_gram": 11123.69,
-  "tomorrow_price_24k_per_10g": 121349.29,
-  "tomorrow_price_22k_per_10g": 111236.85,
+  "tomorrow_price_24k_per_gram": 12145.09,
+  "tomorrow_price_22k_per_gram": 11133.0,
+  "tomorrow_price_24k_per_10g": 121450.93,
+  "tomorrow_price_22k_per_10g": 111330.02,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -31,34 +31,48 @@
     "mumbai_premium_pct": 0.0,
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
-  "as_of": "2026-12-11T18:29:06.747563Z",
+  "as_of": "2026-12-12T17:07:34.726705Z",
   "source": "model_forecast",
   "market_status": "market_closed",
   "is_live": false,
   "sentiment": {
-    "score": -0.9398,
-    "label": "Bearish",
+    "score": 0.702,
+    "label": "Bullish",
     "confidence": "low",
     "signal": "Neutral",
-    "article_count": 2,
+    "article_count": 4,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Terrorist Attack on Mine Ignites Conflict Between Taliban and Pakistan",
-        "source": "Breitbart News",
-        "sentiment": -0.984,
-        "label": "Bearish",
-        "url": "https://www.breitbart.com/asia/2026/12/10/terrorist-attack-on-mine-ignites-conflict-between-taliban-and-pakistan/"
+        "title": "I\u2019ve been loyal to the Apple Watch for over a decade \u2014 but is the Series 12 worth the upgrade?",
+        "source": "New York Post",
+        "sentiment": 0.937,
+        "label": "Bullish",
+        "url": "https://nypost.com/shopping/apple-watch-series-12-review/"
       },
       {
-        "title": "Two arrested after a gun, drugs, gold seized in Clonmel",
-        "source": "RTE",
-        "sentiment": -0.896,
-        "label": "Bearish",
-        "url": "https://www.rte.ie/news/regional/2026/1210/1602514-clonmel-gun-drugs-seizure/"
+        "title": "Rizvi, Dubey Shine At National Shooting Championship",
+        "source": "Rediff.com",
+        "sentiment": 0.823,
+        "label": "Bullish",
+        "url": "https://www.rediff.com/sports/report/ahvar-rizvi-pragati-dubey-clinch-gold-at-69th-nscc/20261211.htm"
+      },
+      {
+        "title": "Nolan Arenado gets chance to erase career regret in Puerto Rico",
+        "source": "Yahoo Entertainment",
+        "sentiment": 0.823,
+        "label": "Bullish",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b8a32e71-a37d-4b37-ace5-4d5249877d1f"
+      },
+      {
+        "title": "Bitcoin is boring and Texas is buying gold: Why now may be time to add the yellow metal to your portfolio, too",
+        "source": "New York Post",
+        "sentiment": 0.226,
+        "label": "Bullish",
+        "url": "https://nypost.com/2026/12/11/business/unhackable-and-on-sale-the-case-for-buying-gold-in-2027/"
       }
     ],
-    "fetched_at": "2026-12-11T18:28:58.406642"
+    "fetched_at": "2026-12-12T17:07:26.778408"
   },
   "model_info": {
     "trained_at": "2026-12-07T09:13:45.868478Z",

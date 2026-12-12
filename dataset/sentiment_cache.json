@@ -1,25 +1,39 @@
 {
-  "score": -0.9398,
-  "label": "Bearish",
+  "score": 0.702,
+  "label": "Bullish",
   "confidence": "low",
-  "article_count": 2,
+  "article_count": 4,
   "top_headlines": [
     {
-      "title": "Terrorist Attack on Mine Ignites Conflict Between Taliban and Pakistan",
-      "source": "Breitbart News",
-      "sentiment": -0.984,
-      "label": "Bearish",
-      "url": "https://www.breitbart.com/asia/2026/12/10/terrorist-attack-on-mine-ignites-conflict-between-taliban-and-pakistan/"
+      "title": "I\u2019ve been loyal to the Apple Watch for over a decade \u2014 but is the Series 12 worth the upgrade?",
+      "source": "New York Post",
+      "sentiment": 0.937,
+      "label": "Bullish",
+      "url": "https://nypost.com/shopping/apple-watch-series-12-review/"
     },
     {
-      "title": "Two arrested after a gun, drugs, gold seized in Clonmel",
-      "source": "RTE",
-      "sentiment": -0.896,
-      "label": "Bearish",
-      "url": "https://www.rte.ie/news/regional/2026/1210/1602514-clonmel-gun-drugs-seizure/"
+      "title": "Rizvi, Dubey Shine At National Shooting Championship",
+      "source": "Rediff.com",
+      "sentiment": 0.823,
+      "label": "Bullish",
+      "url": "https://www.rediff.com/sports/report/ahvar-rizvi-pragati-dubey-clinch-gold-at-69th-nscc/20261211.htm"
+    },
+    {
+      "title": "Nolan Arenado gets chance to erase career regret in Puerto Rico",
+      "source": "Yahoo Entertainment",
+      "sentiment": 0.823,
+      "label": "Bullish",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b8a32e71-a37d-4b37-ace5-4d5249877d1f"
+    },
+    {
+      "title": "Bitcoin is boring and Texas is buying gold: Why now may be time to add the yellow metal to your portfolio, too",
+      "source": "New York Post",
+      "sentiment": 0.226,
+      "label": "Bullish",
+      "url": "https://nypost.com/2026/12/11/business/unhackable-and-on-sale-the-case-for-buying-gold-in-2027/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-11T18:28:58.406642",
-  "date": "2026-12-11"
+  "fetched_at": "2026-12-12T17:07:26.778408",
+  "date": "2026-12-12"
 }
