@@ -1,39 +1,25 @@
 {
-  "score": 0.702,
-  "label": "Bullish",
+  "score": -0.2384,
+  "label": "Bearish",
   "confidence": "low",
-  "article_count": 4,
+  "article_count": 2,
   "top_headlines": [
     {
-      "title": "I\u2019ve been loyal to the Apple Watch for over a decade \u2014 but is the Series 12 worth the upgrade?",
-      "source": "New York Post",
-      "sentiment": 0.937,
-      "label": "Bullish",
-      "url": "https://nypost.com/shopping/apple-watch-series-12-review/"
+      "title": "Woman among 5 Bihar natives held in Golmuri PSU bank robbery case",
+      "source": "The Times of India",
+      "sentiment": -0.477,
+      "label": "Bearish",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/woman-among-5-bihar-natives-held-in-golmuri-psu-bank-robbery-case/articleshow/136684864.cms"
     },
     {
-      "title": "Rizvi, Dubey Shine At National Shooting Championship",
-      "source": "Rediff.com",
-      "sentiment": 0.823,
-      "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/ahvar-rizvi-pragati-dubey-clinch-gold-at-69th-nscc/20261211.htm"
-    },
-    {
-      "title": "Nolan Arenado gets chance to erase career regret in Puerto Rico",
-      "source": "Yahoo Entertainment",
-      "sentiment": 0.823,
-      "label": "Bullish",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b8a32e71-a37d-4b37-ace5-4d5249877d1f"
-    },
-    {
-      "title": "Bitcoin is boring and Texas is buying gold: Why now may be time to add the yellow metal to your portfolio, too",
-      "source": "New York Post",
-      "sentiment": 0.226,
-      "label": "Bullish",
-      "url": "https://nypost.com/2026/12/11/business/unhackable-and-on-sale-the-case-for-buying-gold-in-2027/"
+      "title": "Rolex Day-Date History: 70 Years of the President\u2019s Watch",
+      "source": "Hautetime.com",
+      "sentiment": 0.0,
+      "label": "Neutral",
+      "url": "https://www.hautetime.com/rolex-day-date-history-70-years/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-12T17:07:26.778408",
-  "date": "2026-12-12"
+  "fetched_at": "2026-12-13T16:21:51.293588",
+  "date": "2026-12-13"
 }
