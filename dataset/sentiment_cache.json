@@ -1,25 +1,46 @@
 {
-  "score": -0.2384,
+  "score": -0.0653,
   "label": "Bearish",
-  "confidence": "low",
-  "article_count": 2,
+  "confidence": "medium",
+  "article_count": 5,
   "top_headlines": [
     {
-      "title": "Woman among 5 Bihar natives held in Golmuri PSU bank robbery case",
-      "source": "The Times of India",
-      "sentiment": -0.477,
+      "title": "Pledged your gold for a loan? Falling prices and rising defaults put thousands of borrowers' family jewellery at risk",
+      "source": "Livemint",
+      "sentiment": -0.7,
       "label": "Bearish",
-      "url": "https://timesofindia.indiatimes.com/city/ranchi/woman-among-5-bihar-natives-held-in-golmuri-psu-bank-robbery-case/articleshow/136684864.cms"
+      "url": "https://www.livemint.com/money/personal-finance/pledged-your-gold-for-a-loan-falling-prices-and-rising-defaults-put-thousands-of-borrowers-family-jewellery-at-risk-11797171324415.html"
     },
     {
-      "title": "Rolex Day-Date History: 70 Years of the President\u2019s Watch",
-      "source": "Hautetime.com",
+      "title": "Maharashtra Strengthens Grip On Khelo India Youth Games Medal Tally",
+      "source": "Rediff.com",
+      "sentiment": 0.954,
+      "label": "Bullish",
+      "url": "https://www.rediff.com/sports/report/maharashtra-consolidate-top-spot-with-14-gold-medals-at-khelo-india-youth-games-2026/20261213.htm"
+    },
+    {
+      "title": "Moment terrified Christmas shoppers in Notting Hill left stunned as violent thug launches attack on bystander",
+      "source": "Dailymail.com",
+      "sentiment": -0.869,
+      "label": "Bearish",
+      "url": "https://www.dailymail.com/news/article-16365915/moment-thug-abuse-punched-man-Christmas-shoppers-west-London-market.html"
+    },
+    {
+      "title": "1987 Pontiac Fiero GT",
+      "source": "Bringatrailer.com",
+      "sentiment": 0.818,
+      "label": "Bullish",
+      "url": "https://bringatrailer.com/listing/1987-pontiac-fiero-gt-28/"
+    },
+    {
+      "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+      "source": "Business Standard",
       "sentiment": 0.0,
       "label": "Neutral",
-      "url": "https://www.hautetime.com/rolex-day-date-history-70-years/"
+      "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-13T16:21:51.293588",
-  "date": "2026-12-13"
+  "fetched_at": "2026-12-14T15:01:27.209045",
+  "date": "2026-12-14"
 }
