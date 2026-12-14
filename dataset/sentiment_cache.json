@@ -1,46 +1,25 @@
 {
-  "score": -0.0653,
+  "score": -0.074,
   "label": "Bearish",
-  "confidence": "medium",
-  "article_count": 5,
+  "confidence": "low",
+  "article_count": 2,
   "top_headlines": [
     {
-      "title": "Pledged your gold for a loan? Falling prices and rising defaults put thousands of borrowers' family jewellery at risk",
-      "source": "Livemint",
-      "sentiment": -0.7,
-      "label": "Bearish",
-      "url": "https://www.livemint.com/money/personal-finance/pledged-your-gold-for-a-loan-falling-prices-and-rising-defaults-put-thousands-of-borrowers-family-jewellery-at-risk-11797171324415.html"
-    },
-    {
-      "title": "Maharashtra Strengthens Grip On Khelo India Youth Games Medal Tally",
-      "source": "Rediff.com",
-      "sentiment": 0.954,
-      "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/maharashtra-consolidate-top-spot-with-14-gold-medals-at-khelo-india-youth-games-2026/20261213.htm"
-    },
-    {
-      "title": "Moment terrified Christmas shoppers in Notting Hill left stunned as violent thug launches attack on bystander",
+      "title": "Lindsey Vonn suffers new health ordeal as Olympic legend forced to undergo gruesome surgery to remove cancer cells",
       "source": "Dailymail.com",
-      "sentiment": -0.869,
+      "sentiment": -0.95,
       "label": "Bearish",
-      "url": "https://www.dailymail.com/news/article-16365915/moment-thug-abuse-punched-man-Christmas-shoppers-west-London-market.html"
+      "url": "https://www.dailymail.com/sport/othersports/article-16366351/lindsey-vonn-cancer-surgery-milan-cortina.html"
     },
     {
-      "title": "1987 Pontiac Fiero GT",
-      "source": "Bringatrailer.com",
-      "sentiment": 0.818,
+      "title": "$89.99: Beats Studio Buds+ True Wireless Noise Cancelling Earbuds (Ivory, Black/Gold, or Transparent)",
+      "source": "Slickdeals.net",
+      "sentiment": 0.802,
       "label": "Bullish",
-      "url": "https://bringatrailer.com/listing/1987-pontiac-fiero-gt-28/"
-    },
-    {
-      "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-      "source": "Business Standard",
-      "sentiment": 0.0,
-      "label": "Neutral",
-      "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html"
+      "url": "https://slickdeals.net/f/20525700-89-99-beats-studio-buds-true-wireless-noise-cancelling-earbuds-ivory-black-gold-or-transparent"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-14T15:01:27.209045",
+  "fetched_at": "2026-12-14T17:48:04.933747",
   "date": "2026-12-14"
 }
