@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-14T17:48:11.248683Z",
-  "prediction_date": "2026-12-15",
-  "target_date": "2026-12-15",
+  "generated_at": "2026-12-15T21:57:13.808318Z",
+  "prediction_date": "2026-12-17",
+  "target_date": "2026-12-17",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": false,
-  "last_data_date": "2026-12-14",
-  "last_actual_usd": 3711.6,
-  "reference_live_usd": 3686.3,
-  "reference_as_of": "2026-12-14T17:48:13.626104Z",
+  "last_data_date": "2026-12-15",
+  "last_actual_usd": 3727.0,
+  "reference_live_usd": 3727.0,
+  "reference_as_of": "2026-12-15T21:57:15.089665Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3687.89,
-  "usd_inr_rate": 92.15,
+  "tomorrow_usd": 3730.21,
+  "usd_inr_rate": 91.98,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.043,
-  "direction_delta_usd": 1.59,
-  "pct_change": 0.043,
-  "tomorrow_price_24k_per_gram": 11929.07,
-  "tomorrow_price_22k_per_gram": 10934.98,
-  "tomorrow_price_24k_per_10g": 119290.74,
-  "tomorrow_price_22k_per_10g": 109349.84,
+  "direction_delta_pct": 0.086,
+  "direction_delta_usd": 3.21,
+  "pct_change": 0.086,
+  "tomorrow_price_24k_per_gram": 12043.71,
+  "tomorrow_price_22k_per_gram": 11040.07,
+  "tomorrow_price_24k_per_10g": 120437.13,
+  "tomorrow_price_22k_per_10g": 110400.7,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,43 +32,64 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3647.9,
-    "upper_usd": 3754.81,
-    "lower_24k_per_gram": 11799.74,
-    "upper_24k_per_gram": 12145.55,
-    "lower_22k_per_gram": 10816.43,
-    "upper_22k_per_gram": 11133.42,
-    "interval_pct": 2.9
+    "lower_usd": 3688.25,
+    "upper_usd": 3789.15,
+    "lower_24k_per_gram": 11908.25,
+    "upper_24k_per_gram": 12234.03,
+    "lower_22k_per_gram": 10915.9,
+    "upper_22k_per_gram": 11214.53,
+    "interval_pct": 2.7
   },
-  "direction_confidence": 61.4,
-  "as_of": "2026-12-14T17:48:13.626104Z",
+  "direction_confidence": 58.9,
+  "as_of": "2026-12-15T21:57:15.089665Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": -0.074,
-    "label": "Bearish",
-    "confidence": "low",
+    "score": 0.1031,
+    "label": "Bullish",
+    "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 2,
+    "article_count": 6,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Lindsey Vonn suffers new health ordeal as Olympic legend forced to undergo gruesome surgery to remove cancer cells",
-        "source": "Dailymail.com",
-        "sentiment": -0.95,
-        "label": "Bearish",
-        "url": "https://www.dailymail.com/sport/othersports/article-16366351/lindsey-vonn-cancer-surgery-milan-cortina.html"
+        "title": "Cubs Predicted to Bring Back 4-Time Gold Glove Winner After Lockout",
+        "source": "Biztoc.com",
+        "sentiment": 0.848,
+        "label": "Bullish",
+        "url": "https://biztoc.com/x/8ec3d469fbc09578"
       },
       {
-        "title": "$89.99: Beats Studio Buds+ True Wireless Noise Cancelling Earbuds (Ivory, Black/Gold, or Transparent)",
-        "source": "Slickdeals.net",
-        "sentiment": 0.802,
+        "title": "Trump finds a sneaky way to punish world leaders for snubbing his resort",
+        "source": "Raw Story",
+        "sentiment": -0.735,
+        "label": "Bearish",
+        "url": "https://www.rawstory.com/raw-investigates/g20-trump/"
+      },
+      {
+        "title": "22-Foot Gold Statue Of Trump Becomes Talking Point At G20 Summit",
+        "source": "Biztoc.com",
+        "sentiment": 0.25,
         "label": "Bullish",
-        "url": "https://slickdeals.net/f/20525700-89-99-beats-studio-buds-true-wireless-noise-cancelling-earbuds-ivory-black-gold-or-transparent"
+        "url": "https://biztoc.com/x/62db72126f9743d5"
+      },
+      {
+        "title": "The Royal Oak Flying Tourbillon Turns Red With Gold Leaf & Enamel",
+        "source": "Hautetime.com",
+        "sentiment": 0.153,
+        "label": "Bullish",
+        "url": "https://www.hautetime.com/audemars-piguet-royal-oak-flying-tourbillon-red-enamel/"
+      },
+      {
+        "title": "Minnesota\u2019s PJ Fleck nabs Jason Eck\u2019s former OC as new play caller",
+        "source": "ClutchPoints",
+        "sentiment": 0.103,
+        "label": "Bullish",
+        "url": "https://clutchpoints.com/ncaa-football/minnesota-football-news-pj-fleck-nabs-jason-eck-former-oc-luke-schleusner-new-play-caller"
       }
     ],
-    "fetched_at": "2026-12-14T17:48:04.933747"
+    "fetched_at": "2026-12-15T21:57:06.148396"
   },
   "model_info": {
     "trained_at": "2026-12-14T15:02:19.795258Z",

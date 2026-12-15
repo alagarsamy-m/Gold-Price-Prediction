@@ -1,25 +1,46 @@
 {
-  "score": -0.074,
-  "label": "Bearish",
-  "confidence": "low",
-  "article_count": 2,
+  "score": 0.1031,
+  "label": "Bullish",
+  "confidence": "medium",
+  "article_count": 6,
   "top_headlines": [
     {
-      "title": "Lindsey Vonn suffers new health ordeal as Olympic legend forced to undergo gruesome surgery to remove cancer cells",
-      "source": "Dailymail.com",
-      "sentiment": -0.95,
-      "label": "Bearish",
-      "url": "https://www.dailymail.com/sport/othersports/article-16366351/lindsey-vonn-cancer-surgery-milan-cortina.html"
+      "title": "Cubs Predicted to Bring Back 4-Time Gold Glove Winner After Lockout",
+      "source": "Biztoc.com",
+      "sentiment": 0.848,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/8ec3d469fbc09578"
     },
     {
-      "title": "$89.99: Beats Studio Buds+ True Wireless Noise Cancelling Earbuds (Ivory, Black/Gold, or Transparent)",
-      "source": "Slickdeals.net",
-      "sentiment": 0.802,
+      "title": "Trump finds a sneaky way to punish world leaders for snubbing his resort",
+      "source": "Raw Story",
+      "sentiment": -0.735,
+      "label": "Bearish",
+      "url": "https://www.rawstory.com/raw-investigates/g20-trump/"
+    },
+    {
+      "title": "22-Foot Gold Statue Of Trump Becomes Talking Point At G20 Summit",
+      "source": "Biztoc.com",
+      "sentiment": 0.25,
       "label": "Bullish",
-      "url": "https://slickdeals.net/f/20525700-89-99-beats-studio-buds-true-wireless-noise-cancelling-earbuds-ivory-black-gold-or-transparent"
+      "url": "https://biztoc.com/x/62db72126f9743d5"
+    },
+    {
+      "title": "The Royal Oak Flying Tourbillon Turns Red With Gold Leaf & Enamel",
+      "source": "Hautetime.com",
+      "sentiment": 0.153,
+      "label": "Bullish",
+      "url": "https://www.hautetime.com/audemars-piguet-royal-oak-flying-tourbillon-red-enamel/"
+    },
+    {
+      "title": "Minnesota\u2019s PJ Fleck nabs Jason Eck\u2019s former OC as new play caller",
+      "source": "ClutchPoints",
+      "sentiment": 0.103,
+      "label": "Bullish",
+      "url": "https://clutchpoints.com/ncaa-football/minnesota-football-news-pj-fleck-nabs-jason-eck-former-oc-luke-schleusner-new-play-caller"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-14T17:48:04.933747",
-  "date": "2026-12-14"
+  "fetched_at": "2026-12-15T21:57:06.148396",
+  "date": "2026-12-16"
 }
