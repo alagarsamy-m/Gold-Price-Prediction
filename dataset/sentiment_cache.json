@@ -1,46 +1,46 @@
 {
-  "score": 0.1031,
+  "score": 0.2792,
   "label": "Bullish",
   "confidence": "medium",
   "article_count": 6,
   "top_headlines": [
     {
-      "title": "Cubs Predicted to Bring Back 4-Time Gold Glove Winner After Lockout",
+      "title": "Gold price today, Tuesday, December 15, 2026: Gold slides back to early-December prices",
       "source": "Biztoc.com",
-      "sentiment": 0.848,
+      "sentiment": 0.572,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/8ec3d469fbc09578"
+      "url": "https://biztoc.com/x/d594f55bfe39b20d"
     },
     {
-      "title": "Trump finds a sneaky way to punish world leaders for snubbing his resort",
-      "source": "Raw Story",
-      "sentiment": -0.735,
+      "title": "The Golden Globes Gift Bag Is Worth Nearly $1 Million. Here\u2019s a Look Inside.",
+      "source": "Robb Report",
+      "sentiment": 0.939,
+      "label": "Bullish",
+      "url": "https://robbreport.com/lifestyle/news/golden-globes-gift-bag-1238903488/"
+    },
+    {
+      "title": "Gold Reserve Provides Update on Responses Filed to Its Rule 60 Motion / New $12.1 Billion Bid in CITGO Sale Proceedings",
+      "source": "Biztoc.com",
+      "sentiment": 0.402,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/5a306cce32177ec7"
+    },
+    {
+      "title": "Two Clerics Suspected in Scythian Gold Smuggling Ring, Human Rights Groups Urging for the Release of Gao Zhen, and More: Morning Links for December 15,\u00a02026",
+      "source": "ARTnews",
+      "sentiment": -0.612,
       "label": "Bearish",
-      "url": "https://www.rawstory.com/raw-investigates/g20-trump/"
+      "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-15-2026-1234810691/"
     },
     {
-      "title": "22-Foot Gold Statue Of Trump Becomes Talking Point At G20 Summit",
+      "title": "Midland Continues to Identify New Gold-Bearing Boulders on the Caniapisc Au Project",
       "source": "Biztoc.com",
-      "sentiment": 0.25,
+      "sentiment": 0.586,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/62db72126f9743d5"
-    },
-    {
-      "title": "The Royal Oak Flying Tourbillon Turns Red With Gold Leaf & Enamel",
-      "source": "Hautetime.com",
-      "sentiment": 0.153,
-      "label": "Bullish",
-      "url": "https://www.hautetime.com/audemars-piguet-royal-oak-flying-tourbillon-red-enamel/"
-    },
-    {
-      "title": "Minnesota\u2019s PJ Fleck nabs Jason Eck\u2019s former OC as new play caller",
-      "source": "ClutchPoints",
-      "sentiment": 0.103,
-      "label": "Bullish",
-      "url": "https://clutchpoints.com/ncaa-football/minnesota-football-news-pj-fleck-nabs-jason-eck-former-oc-luke-schleusner-new-play-caller"
+      "url": "https://biztoc.com/x/73984ac79a2910e9"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-15T21:57:06.148396",
+  "fetched_at": "2026-12-16T13:38:38.269499",
   "date": "2026-12-16"
 }
