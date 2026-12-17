@@ -1,46 +1,46 @@
 {
-  "score": 0.2792,
+  "score": 0.375,
   "label": "Bullish",
   "confidence": "medium",
-  "article_count": 6,
+  "article_count": 7,
   "top_headlines": [
     {
-      "title": "Gold price today, Tuesday, December 15, 2026: Gold slides back to early-December prices",
-      "source": "Biztoc.com",
-      "sentiment": 0.572,
+      "title": "Seven-year-old Greek chess prodigy Sofia Kaliskami becomes world champion with perfect 8/8 score",
+      "source": "Protothema.gr",
+      "sentiment": 0.979,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/d594f55bfe39b20d"
+      "url": "https://en.protothema.gr/2026/12/16/seven-year-old-greek-chess-prodigy-sofia-kaliskami-becomes-world-champion-with-perfect-8-8-score/"
     },
     {
-      "title": "The Golden Globes Gift Bag Is Worth Nearly $1 Million. Here\u2019s a Look Inside.",
-      "source": "Robb Report",
-      "sentiment": 0.939,
+      "title": "'I've suffered a lot' - Khelif wins on boxing return",
+      "source": "BBC News",
+      "sentiment": 0.818,
       "label": "Bullish",
-      "url": "https://robbreport.com/lifestyle/news/golden-globes-gift-bag-1238903488/"
+      "url": "https://www.bbc.com/sport/boxing/articles/ck1l039m2l3ro"
     },
     {
-      "title": "Gold Reserve Provides Update on Responses Filed to Its Rule 60 Motion / New $12.1 Billion Bid in CITGO Sale Proceedings",
-      "source": "Biztoc.com",
-      "sentiment": 0.402,
+      "title": "'I suffered a lot' - Khelif wins on boxing return",
+      "source": "BBC News",
+      "sentiment": 0.818,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/5a306cce32177ec7"
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro"
     },
     {
-      "title": "Two Clerics Suspected in Scythian Gold Smuggling Ring, Human Rights Groups Urging for the Release of Gao Zhen, and More: Morning Links for December 15,\u00a02026",
-      "source": "ARTnews",
-      "sentiment": -0.612,
-      "label": "Bearish",
-      "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-15-2026-1234810691/"
+      "title": "Willie McGinest demands Tom Brady-esque trait from Josh Allen",
+      "source": "HITC - Football, Gaming, Movies, TV, Music",
+      "sentiment": 0.807,
+      "label": "Bullish",
+      "url": "https://www.hitc.com/willie-mcginest-demands-tom-brady-esque-trait-from-josh-allen-not-disrespecting-those/"
     },
     {
-      "title": "Midland Continues to Identify New Gold-Bearing Boulders on the Caniapisc Au Project",
-      "source": "Biztoc.com",
-      "sentiment": 0.586,
+      "title": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch \u20b91.30 lakh again? Here's what experts say",
+      "source": "Livemint",
+      "sentiment": 0.077,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/73984ac79a2910e9"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-16T13:38:38.269499",
-  "date": "2026-12-16"
+  "fetched_at": "2026-12-17T08:41:49.405961",
+  "date": "2026-12-17"
 }
