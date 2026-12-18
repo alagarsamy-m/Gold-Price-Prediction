@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-17T08:41:54.579188Z",
-  "prediction_date": "2026-12-18",
-  "target_date": "2026-12-18",
+  "generated_at": "2026-12-18T08:36:03.555305Z",
+  "prediction_date": "2026-12-19",
+  "target_date": "2026-12-19",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
-  "market_closed": false,
-  "last_data_date": "2026-12-17",
-  "last_actual_usd": 3692.8,
-  "reference_live_usd": 3693.1,
-  "reference_as_of": "2026-12-17T08:41:56.139841Z",
+  "market_closed": true,
+  "last_data_date": "2026-12-18",
+  "last_actual_usd": 3689.5,
+  "reference_live_usd": 3689.2,
+  "reference_as_of": "2026-12-18T08:36:05.515706Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3694.69,
-  "usd_inr_rate": 92.225,
+  "tomorrow_usd": 3689.2,
+  "usd_inr_rate": 92.445,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.043,
-  "direction_delta_usd": 1.59,
-  "pct_change": 0.043,
-  "tomorrow_price_24k_per_gram": 11960.81,
-  "tomorrow_price_22k_per_gram": 10964.07,
-  "tomorrow_price_24k_per_10g": 119608.06,
-  "tomorrow_price_22k_per_10g": 109640.72,
+  "direction_delta_pct": 0.0,
+  "direction_delta_usd": 0.0,
+  "pct_change": 0.0,
+  "tomorrow_price_24k_per_gram": 11971.52,
+  "tomorrow_price_22k_per_gram": 10973.9,
+  "tomorrow_price_24k_per_10g": 119715.24,
+  "tomorrow_price_22k_per_10g": 109738.97,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -31,65 +31,55 @@
     "mumbai_premium_pct": 0.0,
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
-  "confidence_interval": {
-    "lower_usd": 3656.56,
-    "upper_usd": 3766.12,
-    "lower_24k_per_gram": 11837.38,
-    "upper_24k_per_gram": 12192.06,
-    "lower_22k_per_gram": 10850.93,
-    "upper_22k_per_gram": 11176.06,
-    "interval_pct": 2.97
-  },
-  "direction_confidence": 58.9,
-  "as_of": "2026-12-17T08:41:56.139841Z",
+  "as_of": "2026-12-18T08:36:05.515706Z",
   "source": "model_forecast",
-  "market_status": "forecast",
+  "market_status": "market_closed",
   "is_live": false,
   "sentiment": {
-    "score": 0.375,
-    "label": "Bullish",
+    "score": -0.0169,
+    "label": "Neutral",
     "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 7,
+    "article_count": 5,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Seven-year-old Greek chess prodigy Sofia Kaliskami becomes world champion with perfect 8/8 score",
-        "source": "Protothema.gr",
-        "sentiment": 0.979,
-        "label": "Bullish",
-        "url": "https://en.protothema.gr/2026/12/16/seven-year-old-greek-chess-prodigy-sofia-kaliskami-becomes-world-champion-with-perfect-8-8-score/"
-      },
-      {
-        "title": "'I've suffered a lot' - Khelif wins on boxing return",
-        "source": "BBC News",
-        "sentiment": 0.818,
-        "label": "Bullish",
-        "url": "https://www.bbc.com/sport/boxing/articles/ck1l039m2l3ro"
-      },
-      {
-        "title": "'I suffered a lot' - Khelif wins on boxing return",
-        "source": "BBC News",
-        "sentiment": 0.818,
-        "label": "Bullish",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro"
-      },
-      {
-        "title": "Willie McGinest demands Tom Brady-esque trait from Josh Allen",
-        "source": "HITC - Football, Gaming, Movies, TV, Music",
-        "sentiment": 0.807,
-        "label": "Bullish",
-        "url": "https://www.hitc.com/willie-mcginest-demands-tom-brady-esque-trait-from-josh-allen-not-disrespecting-those/"
-      },
-      {
-        "title": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch \u20b91.30 lakh again? Here's what experts say",
+        "title": "Gold ETF vs Gold mutual fund vs Physical gold vs Digital gold: Which is best investment for 2027? What experts say",
         "source": "Livemint",
-        "sentiment": 0.077,
+        "sentiment": 0.637,
         "label": "Bullish",
-        "url": "https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html"
+        "url": "https://www.livemint.com/money/personal-finance/gold-etf-vs-gold-mutual-fund-vs-physical-gold-vs-digital-gold-which-is-best-investment-for-2027-what-experts-say-11797492806562.html"
+      },
+      {
+        "title": "Gold price prediction: Will gold go to Rs 1.38 lakh & silver hit Rs 1.64 lakh? Check outlook on December 17, 2026",
+        "source": "The Times of India",
+        "sentiment": -0.402,
+        "label": "Bearish",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-17-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136813067.cms"
+      },
+      {
+        "title": "A nadir for Man United? The ultimate humiliation looms ahead of trip to Arsenal in Premier League",
+        "source": "Yahoo Entertainment",
+        "sentiment": -0.572,
+        "label": "Bearish",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_480e29a6-7310-4119-aaef-410630662f27"
+      },
+      {
+        "title": "Today\u2019s Gold Rate in India December 17: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+        "source": "BusinessLine",
+        "sentiment": 0.0,
+        "label": "Neutral",
+        "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-17-2026/article71826315.ece"
+      },
+      {
+        "title": "Today\u2019s Gold Rate in India December 17: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+        "source": "BusinessLine",
+        "sentiment": 0.0,
+        "label": "Neutral",
+        "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-17-2026/article71826316.ece"
       }
     ],
-    "fetched_at": "2026-12-17T08:41:49.405961"
+    "fetched_at": "2026-12-18T08:35:56.354095"
   },
   "model_info": {
     "trained_at": "2026-12-14T15:02:19.795258Z",

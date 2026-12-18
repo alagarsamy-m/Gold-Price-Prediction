@@ -1,46 +1,46 @@
 {
-  "score": 0.375,
-  "label": "Bullish",
+  "score": -0.0169,
+  "label": "Neutral",
   "confidence": "medium",
-  "article_count": 7,
+  "article_count": 5,
   "top_headlines": [
     {
-      "title": "Seven-year-old Greek chess prodigy Sofia Kaliskami becomes world champion with perfect 8/8 score",
-      "source": "Protothema.gr",
-      "sentiment": 0.979,
-      "label": "Bullish",
-      "url": "https://en.protothema.gr/2026/12/16/seven-year-old-greek-chess-prodigy-sofia-kaliskami-becomes-world-champion-with-perfect-8-8-score/"
-    },
-    {
-      "title": "'I've suffered a lot' - Khelif wins on boxing return",
-      "source": "BBC News",
-      "sentiment": 0.818,
-      "label": "Bullish",
-      "url": "https://www.bbc.com/sport/boxing/articles/ck1l039m2l3ro"
-    },
-    {
-      "title": "'I suffered a lot' - Khelif wins on boxing return",
-      "source": "BBC News",
-      "sentiment": 0.818,
-      "label": "Bullish",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro"
-    },
-    {
-      "title": "Willie McGinest demands Tom Brady-esque trait from Josh Allen",
-      "source": "HITC - Football, Gaming, Movies, TV, Music",
-      "sentiment": 0.807,
-      "label": "Bullish",
-      "url": "https://www.hitc.com/willie-mcginest-demands-tom-brady-esque-trait-from-josh-allen-not-disrespecting-those/"
-    },
-    {
-      "title": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch \u20b91.30 lakh again? Here's what experts say",
+      "title": "Gold ETF vs Gold mutual fund vs Physical gold vs Digital gold: Which is best investment for 2027? What experts say",
       "source": "Livemint",
-      "sentiment": 0.077,
+      "sentiment": 0.637,
       "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-etf-vs-gold-mutual-fund-vs-physical-gold-vs-digital-gold-which-is-best-investment-for-2027-what-experts-say-11797492806562.html"
+    },
+    {
+      "title": "Gold price prediction: Will gold go to Rs 1.38 lakh & silver hit Rs 1.64 lakh? Check outlook on December 17, 2026",
+      "source": "The Times of India",
+      "sentiment": -0.402,
+      "label": "Bearish",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-17-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136813067.cms"
+    },
+    {
+      "title": "A nadir for Man United? The ultimate humiliation looms ahead of trip to Arsenal in Premier League",
+      "source": "Yahoo Entertainment",
+      "sentiment": -0.572,
+      "label": "Bearish",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_480e29a6-7310-4119-aaef-410630662f27"
+    },
+    {
+      "title": "Today\u2019s Gold Rate in India December 17: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+      "source": "BusinessLine",
+      "sentiment": 0.0,
+      "label": "Neutral",
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-17-2026/article71826315.ece"
+    },
+    {
+      "title": "Today\u2019s Gold Rate in India December 17: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+      "source": "BusinessLine",
+      "sentiment": 0.0,
+      "label": "Neutral",
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-17-2026/article71826316.ece"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-17T08:41:49.405961",
-  "date": "2026-12-17"
+  "fetched_at": "2026-12-18T08:35:56.354095",
+  "date": "2026-12-18"
 }

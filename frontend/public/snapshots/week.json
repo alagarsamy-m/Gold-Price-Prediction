@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:41:54.579188Z",
+  "generated_at": "2026-12-18T08:36:03.555305Z",
   "forecast": [
     {
       "date": "2026-12-14",
@@ -23,11 +23,11 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "up",
-      "direction_delta_pct": 0.501,
-      "direction_delta_usd": 18.5
+      "direction_delta_pct": 0.615,
+      "direction_delta_usd": 22.7
     },
     {
       "date": "2026-12-15",
@@ -51,11 +51,11 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "up",
-      "direction_delta_pct": 0.918,
-      "direction_delta_usd": 33.9
+      "direction_delta_pct": 1.033,
+      "direction_delta_usd": 38.1
     },
     {
       "date": "2026-12-16",
@@ -79,11 +79,11 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "down",
-      "direction_delta_pct": -0.864,
-      "direction_delta_usd": -31.9
+      "direction_delta_pct": -0.751,
+      "direction_delta_usd": -27.7
     },
     {
       "date": "2026-12-17",
@@ -107,29 +107,27 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "stable",
-      "direction_delta_pct": -0.008,
-      "direction_delta_usd": -0.3
+      "direction_delta_pct": 0.106,
+      "direction_delta_usd": 3.9
     },
     {
-      "target_date": "2026-12-18",
       "date": "2026-12-18",
+      "target_date": "2026-12-18",
       "day": "Fri",
-      "usd": 3694.69,
-      "usd_inr_rate": 92.225,
-      "status": "forecast",
+      "status": "actual",
+      "market_status": "actual",
       "is_trading_day": true,
-      "trend": "up",
-      "pct_change": 0.043,
-      "delta_usd": 1.59,
+      "usd": 3689.5,
+      "usd_inr_rate": 92.445,
       "location": "Mumbai",
-      "base_per_gram": 10955.13,
-      "price_24k_per_gram": 11960.81,
-      "price_22k_per_gram": 10964.07,
-      "price_24k_per_10g": 119608.06,
-      "price_22k_per_10g": 109640.72,
+      "base_per_gram": 10965.83,
+      "price_24k_per_gram": 11972.5,
+      "price_22k_per_gram": 10974.79,
+      "price_24k_per_10g": 119724.98,
+      "price_22k_per_10g": 109747.9,
       "pricing_formula": {
         "base_formula": "(USD_per_oz * USDINR) / 31.1035",
         "customs_duty_pct": 6.0,
@@ -137,40 +135,27 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "direction_confidence": 58.9,
-      "confidence_interval": {
-        "lower_usd": 3656.56,
-        "upper_usd": 3766.12,
-        "lower_24k_per_gram": 11837.38,
-        "upper_24k_per_gram": 12192.06,
-        "lower_22k_per_gram": 10850.93,
-        "upper_22k_per_gram": 11176.06,
-        "interval_pct": 2.97
-      },
-      "market_status": "forecast",
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "stable",
-      "direction_delta_pct": 0.043,
-      "direction_delta_usd": 1.59
+      "direction_delta_pct": 0.016,
+      "direction_delta_usd": 0.6
     },
     {
-      "target_date": "2026-12-19",
       "date": "2026-12-19",
+      "target_date": "2026-12-19",
       "day": "Sat",
-      "usd": 3694.69,
-      "usd_inr_rate": 92.225,
       "status": "market_closed",
+      "market_status": "market_closed",
       "is_trading_day": false,
-      "trend": "up",
-      "pct_change": 0.043,
-      "delta_usd": 1.59,
+      "usd": 3689.5,
+      "usd_inr_rate": 92.445,
       "location": "Mumbai",
-      "base_per_gram": 10955.13,
-      "price_24k_per_gram": 11960.81,
-      "price_22k_per_gram": 10964.07,
-      "price_24k_per_10g": 119608.06,
-      "price_22k_per_10g": 109640.72,
+      "base_per_gram": 10965.83,
+      "price_24k_per_gram": 11972.5,
+      "price_22k_per_gram": 10974.79,
+      "price_24k_per_10g": 119724.98,
+      "price_22k_per_10g": 109747.9,
       "pricing_formula": {
         "base_formula": "(USD_per_oz * USDINR) / 31.1035",
         "customs_duty_pct": 6.0,
@@ -178,39 +163,27 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "confidence_interval": {
-        "lower_usd": 3656.56,
-        "upper_usd": 3766.12,
-        "lower_24k_per_gram": 11837.38,
-        "upper_24k_per_gram": 12192.06,
-        "lower_22k_per_gram": 10850.93,
-        "upper_22k_per_gram": 11176.06,
-        "interval_pct": 2.97
-      },
-      "market_status": "market_closed",
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "stable",
-      "direction_delta_pct": 0.043,
-      "direction_delta_usd": 1.59
+      "direction_delta_pct": 0.016,
+      "direction_delta_usd": 0.6
     },
     {
-      "target_date": "2026-12-20",
       "date": "2026-12-20",
+      "target_date": "2026-12-20",
       "day": "Sun",
-      "usd": 3694.69,
-      "usd_inr_rate": 92.225,
       "status": "market_closed",
+      "market_status": "market_closed",
       "is_trading_day": false,
-      "trend": "up",
-      "pct_change": 0.043,
-      "delta_usd": 1.59,
+      "usd": 3689.5,
+      "usd_inr_rate": 92.445,
       "location": "Mumbai",
-      "base_per_gram": 10955.13,
-      "price_24k_per_gram": 11960.81,
-      "price_22k_per_gram": 10964.07,
-      "price_24k_per_10g": 119608.06,
-      "price_22k_per_10g": 109640.72,
+      "base_per_gram": 10965.83,
+      "price_24k_per_gram": 11972.5,
+      "price_22k_per_gram": 10974.79,
+      "price_24k_per_10g": 119724.98,
+      "price_22k_per_10g": 109747.9,
       "pricing_formula": {
         "base_formula": "(USD_per_oz * USDINR) / 31.1035",
         "customs_duty_pct": 6.0,
@@ -218,31 +191,21 @@
         "mumbai_premium_pct": 0.0,
         "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
       },
-      "confidence_interval": {
-        "lower_usd": 3656.56,
-        "upper_usd": 3766.12,
-        "lower_24k_per_gram": 11837.38,
-        "upper_24k_per_gram": 12192.06,
-        "lower_22k_per_gram": 10850.93,
-        "upper_22k_per_gram": 11176.06,
-        "interval_pct": 2.97
-      },
-      "market_status": "market_closed",
-      "reference_live_usd": 3693.1,
-      "reference_live_price_24k_per_gram": 11955.66,
+      "reference_live_usd": 3688.9,
+      "reference_live_price_24k_per_gram": 11970.55,
       "direction_vs_today": "stable",
-      "direction_delta_pct": 0.043,
-      "direction_delta_usd": 1.59
+      "direction_delta_pct": 0.016,
+      "direction_delta_usd": 0.6
     }
   ],
   "market_context": {
-    "usd_per_oz": 3693.1,
-    "usd_inr_rate": 92.225,
-    "as_of": "2026-12-17T08:41:55.473030Z",
+    "usd_per_oz": 3688.9,
+    "usd_inr_rate": 92.445,
+    "as_of": "2026-12-18T08:36:04.901914Z",
     "source": "yfinance",
     "market_status": "live",
     "is_live": true,
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-18",
     "location": "Mumbai"
   }
 }
