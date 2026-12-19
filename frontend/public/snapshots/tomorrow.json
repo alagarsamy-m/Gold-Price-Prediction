@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-18T08:36:03.555305Z",
-  "prediction_date": "2026-12-19",
-  "target_date": "2026-12-19",
+  "generated_at": "2026-12-19T08:16:50.149106Z",
+  "prediction_date": "2026-12-20",
+  "target_date": "2026-12-20",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": true,
   "last_data_date": "2026-12-18",
-  "last_actual_usd": 3689.5,
-  "reference_live_usd": 3689.2,
-  "reference_as_of": "2026-12-18T08:36:05.515706Z",
+  "last_actual_usd": 3677.9,
+  "reference_live_usd": 3677.9,
+  "reference_as_of": "2026-12-19T08:16:51.555380Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3689.2,
-  "usd_inr_rate": 92.445,
+  "tomorrow_usd": 3677.9,
+  "usd_inr_rate": 92.31,
   "trend": "stable",
   "direction_vs_today": "stable",
   "direction_delta_pct": 0.0,
   "direction_delta_usd": 0.0,
   "pct_change": 0.0,
-  "tomorrow_price_24k_per_gram": 11971.52,
-  "tomorrow_price_22k_per_gram": 10973.9,
-  "tomorrow_price_24k_per_10g": 119715.24,
-  "tomorrow_price_22k_per_10g": 109738.97,
+  "tomorrow_price_24k_per_gram": 11917.43,
+  "tomorrow_price_22k_per_gram": 10924.31,
+  "tomorrow_price_24k_per_10g": 119174.27,
+  "tomorrow_price_22k_per_10g": 109243.08,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -31,55 +31,55 @@
     "mumbai_premium_pct": 0.0,
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
-  "as_of": "2026-12-18T08:36:05.515706Z",
+  "as_of": "2026-12-19T08:16:51.555380Z",
   "source": "model_forecast",
   "market_status": "market_closed",
   "is_live": false,
   "sentiment": {
-    "score": -0.0169,
-    "label": "Neutral",
+    "score": 0.2473,
+    "label": "Bullish",
     "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 5,
+    "article_count": 9,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Gold ETF vs Gold mutual fund vs Physical gold vs Digital gold: Which is best investment for 2027? What experts say",
-        "source": "Livemint",
-        "sentiment": 0.637,
+        "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
+        "source": "Economictimes.com",
+        "sentiment": 0.844,
         "label": "Bullish",
-        "url": "https://www.livemint.com/money/personal-finance/gold-etf-vs-gold-mutual-fund-vs-physical-gold-vs-digital-gold-which-is-best-investment-for-2027-what-experts-say-11797492806562.html"
+        "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms"
       },
       {
-        "title": "Gold price prediction: Will gold go to Rs 1.38 lakh & silver hit Rs 1.64 lakh? Check outlook on December 17, 2026",
-        "source": "The Times of India",
-        "sentiment": -0.402,
+        "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
+        "source": "Economictimes.com",
+        "sentiment": 0.691,
+        "label": "Bullish",
+        "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms"
+      },
+      {
+        "title": "\u2018I Can Live With A\u2019ja Wilson at 6,\u2019 \u2018I Cannot Live With Caitlin Clark Being at 54\u2019 \u2013 Linda Cohn Questions Bleacher Report\u2019s Top Athlete Rankings",
+        "source": "Pro Football Network",
+        "sentiment": 0.791,
+        "label": "Bullish",
+        "url": "https://www.profootballnetwork.com/wnba/linda-cohn-caitlin-clark-rankings/"
+      },
+      {
+        "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
+        "source": "Business Standard",
+        "sentiment": -0.421,
         "label": "Bearish",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-17-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136813067.cms"
+        "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
       },
       {
-        "title": "A nadir for Man United? The ultimate humiliation looms ahead of trip to Arsenal in Premier League",
-        "source": "Yahoo Entertainment",
-        "sentiment": -0.572,
-        "label": "Bearish",
-        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_480e29a6-7310-4119-aaef-410630662f27"
-      },
-      {
-        "title": "Today\u2019s Gold Rate in India December 17: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
-        "source": "BusinessLine",
-        "sentiment": 0.0,
-        "label": "Neutral",
-        "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-17-2026/article71826315.ece"
-      },
-      {
-        "title": "Today\u2019s Gold Rate in India December 17: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-        "source": "BusinessLine",
-        "sentiment": 0.0,
-        "label": "Neutral",
-        "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-17-2026/article71826316.ece"
+        "title": "He Gave His Plain Gray Bathroom a Designer Look Without Installing a Single Wall Tile",
+        "source": "Homedit.com",
+        "sentiment": 0.296,
+        "label": "Bullish",
+        "url": "https://www.homedit.com/he-gave-his-plain-gray-bathroom-a-designer-look-without-installing-a-single-wall-tile/"
       }
     ],
-    "fetched_at": "2026-12-18T08:35:56.354095"
+    "fetched_at": "2026-12-19T08:16:44.878872"
   },
   "model_info": {
     "trained_at": "2026-12-14T15:02:19.795258Z",
